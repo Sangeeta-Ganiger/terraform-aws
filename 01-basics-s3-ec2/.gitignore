@@ -1,0 +1,13 @@
+# Never commit these: state can contain secrets   [Day 4]
+*.tfstate
+*.tfstate.*
+.terraform/
+crash.log
+*.tfplan
+tfplan
+
+# Local secret variable files (keep terraform.tfvars only if it has NO secrets)
+*.auto.tfvars
+secret.tfvars
+
+# Do commit .terraform.lock.hcl (pins provider versions)

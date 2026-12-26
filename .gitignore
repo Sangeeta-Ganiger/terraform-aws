@@ -1,0 +1,9 @@
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfplan
+*.pem
+.env
+*.auto.tfvars
+secret.tfvars
+*.bak
